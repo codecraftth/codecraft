@@ -1,0 +1,9 @@
+// Cloudflare Workers (Git) config — serves the static site from the repository root.
+// Deploy command: npx wrangler deploy
+{
+  "name": "project",
+  "compatibility_date": "2026-11-23",
+  "assets": {
+    "directory": "./"
+  }
+}
